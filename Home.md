@@ -16,6 +16,6 @@ Ein Webshop mit dem Fokus der Überlegungen darauf, insbesondere Anwendungslogik
 Anschließend informiert sich die Gruppe über in Frage kommende Datenbanksysteme für das Erfassen der Produkte und entscheidet sich mit Blick auf die enorme Verbreitung und zahlreichen Möglichkeiten für MongoDb. Simultan zu den geforderten Programmieraufgaben wird nun zunächst eine Anmeldeseite basierend auf nodejs und  expressjs entwickelt, die die Benutzerinformationen zunächst als json-Dateien speichert, ehe eine weitere Überarbeitung diese Informationen schließlich schon in eigene mongodb-Datenbank auslagert.
 -Anmerkung: Im Workshop selber wurde den Studenten ein anderes Datenbanksystem (redis) vorgestellt und vorgeschlagen. In Absprache mit den zuständigen Gruppenbetreuern wird allerdings (hauptsächlich aus dem Grund der größeren Verbreitung, aber auch aufgrund der größeren Vielfalt an Optionen gegenüber Reddis)  an der Auswahl mongodb festgehalten-
 
-##Bis 11.05. Erste Schritte hin zum Exposé:
+##Bis 11.05. Erste Überlegungen, Exposé:
 Betrachten der Anforderungen und Erstellen erster Szenarien, um Anforderungen ermitteln und zukünftige Evaluierungen möglich zu machen.
 Entwickeln eines Konzepts für einen Supportchat einer Website, speziell angepasst auf die zuvor kreierten Szenarien.
