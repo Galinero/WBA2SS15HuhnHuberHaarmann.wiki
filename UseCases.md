@@ -16,6 +16,21 @@
 **exceptional flow** Falls der user die Eingaben nicht korrekt ausgefüllt hat wird eine Fehlermeldung
                      aufgerufen.
 
+<h3>Produkt hinzufügen</h3>
+
+**precondition**
+
+**main flow**
+1. Der User gibt Produktname,Hersteller,Herkunftsland, Einzelpreis und ob das Produkt auf Lager ist oder nicht an.
+2. Es wird überprüft ob die Daten alle korrekt eingegeben wurden.
+3. Die eingegebenen Daten werden in der Datenbankgespeichert.
+4. Der user become eine Bestätigung, dass das Produkt hinzugefügt wurde.
+
+**postcondition**
+
+**exceptional flow** Falls der User die Daten nicht korrekt eingegeben hat wird eine Fehler-
+                     Nachricht ausgegeben.
+
 
 
 
