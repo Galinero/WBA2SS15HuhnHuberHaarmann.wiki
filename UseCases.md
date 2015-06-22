@@ -16,7 +16,7 @@
 **exceptional flow** Falls der user die Eingaben nicht korrekt ausgefüllt hat wird eine Fehlermeldung
                      aufgerufen.
 
-<h3>2.Produkt hinzufügen</h3>
+<h3>2. Produkt hinzufügen</h3>
 
 **precondition**
 
@@ -31,7 +31,7 @@
 **exceptional flow** Falls der User die Daten nicht korrekt eingegeben hat wird eine Fehler-
                      Nachricht ausgegeben.
 
-<h3>3.Produkt ändern</h3>
+<h3>3. Produkt ändern</h3>
 
 **precondition**
 
@@ -45,7 +45,7 @@
                      Nachricht ausgegeben.
 **exceptional flow** Falls es das Produkt nicht gibt wird eine Fehlermeldung ausgegeben.
 
-<h3>4.Produkt löschen</h3>
+<h3>4. Produkt löschen</h3>
 
 **precondition**
 
@@ -58,7 +58,7 @@
 **exceptional flow** Falls das Produkt nicht in der Datenbank existiert wird eine Fehlermeldung 
                      ausgegeben.
 
-<h3>5.Produkt suchen</h3>
+<h3>5. Produkt suchen</h3>
 
 **precondition**
 
@@ -69,6 +69,20 @@
 
 **exceptional flow** Falls das Produkt nicht in der Datenbank existiert wird eine Fehlermeldung 
                      ausgegeben.
+
+<h3>6. Anmelden</h3>
+
+**precondition**
+
+**main flow**
+1. Der User gibt seinen Ufernamen und das Passwort ein und drückt auf den Button "login".
+2. Es wird überprüft ob es den Ufernamen gibt und ob das Passwort korrekt ist.
+3. Der User hat sich erfolgreich angemeldet und wird zur nächsten Seite weitergeleitet.
+
+**exceptional flow** Wenn es den Ufernamen nicht gibt oder das Passwort falsch ist, wird eine         
+                     Fehlermeldung ausgegeben. Der User kann sich über den Link "Registrieren"
+                     zur Registrieren-Seite weiterleiten lassen falls er sich noch nicht registriert
+                     hat.
 
 
 
