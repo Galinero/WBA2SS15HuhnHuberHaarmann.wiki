@@ -78,7 +78,7 @@
 
 <h3>6. Anmelden</h3>
 
-**precondition** U
+**precondition** 
 
 **main flow**
 
@@ -88,7 +88,6 @@
 
 **postcondition**
 
-**exceptional flow** Wenn es den Ufernamen nicht gibt oder das Passwort falsch ist, wird eine         
-                     Fehlermeldung ausgegeben. Der User kann sich über den Link "Registrieren"
+**exceptional flow** Wenn es den Ufernamen nicht gibt oder das Passwort falsch ist, wird eine     Fehlermeldung ausgegeben. Der User kann sich über den Link "Registrieren"
                      zur Registrieren-Seite weiterleiten lassen falls er sich noch nicht registriert
                      hat.
