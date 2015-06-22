@@ -91,3 +91,17 @@
 **exceptional flow** Wenn es den Ufernamen nicht gibt oder das Passwort falsch ist, wird eine     Fehlermeldung ausgegeben. Der User kann sich über den Link "Registrieren"
                      zur Registrieren-Seite weiterleiten lassen falls er sich noch nicht registriert
                      hat.
+
+<h3>7. Produkt bestellen</h3>
+
+**precondition** Produkt ist ausgewaehlt, Produkt ist auf Lager
+
+**main flow**
+
+1. 
+2. 
+3. 
+
+**postcondition**
+
+**exceptional flow** 
