@@ -6,10 +6,10 @@
 
 **main flow**
 
-1. Der User gibt Name,Nachname,Straße,Nummer,Stadt,PLZ,Username und Passwort ein.</br>
-2. Es wird überprüft ob alle Eingaben korrekt ausgefüllt sind.</br>
-3. Die Daten werden in der Datenbank gespeichert</br>
-4. Der User erhält eine Bestätigung für die Registrierung.</br>
+1. Der User gibt Name,Nachname,Straße,Nummer,Stadt,PLZ,Username und Passwort ein.
+2. Es wird überprüft ob alle Eingaben korrekt ausgefüllt sind.
+3. Die Daten werden in der Datenbank gespeichert
+4. Der User erhält eine Bestätigung für die Registrierung.
 
 **postcondition** -
 
@@ -21,10 +21,10 @@
 **precondition**
 
 **main flow**
-1. Der User gibt Produktname,Hersteller,Herkunftsland, Einzelpreis und ob das Produkt auf Lager ist oder nicht an.</br>
-2. Es wird überprüft ob die Daten alle korrekt eingegeben wurden.</br>
-3. Die eingegebenen Daten werden in der Datenbankgespeichert.</br>
-4. Der user become eine Bestätigung, dass das Produkt hinzugefügt wurde.</br>
+1. Der User gibt Produktname,Hersteller,Herkunftsland, Einzelpreis und ob das Produkt auf Lager ist oder nicht an.
+2. Es wird überprüft ob die Daten alle korrekt eingegeben wurden.
+3. Die eingegebenen Daten werden in der Datenbankgespeichert.
+4. Der user become eine Bestätigung, dass das Produkt hinzugefügt wurde.
 
 **postcondition**
 
@@ -36,10 +36,10 @@
 **precondition**
 
 **main flow**
-1. Der User gibt Produktname,Hersteller und die Änderungen bei Herkunftsland, Einzelpreis und ob das Produkt auf Lager ist oder nicht an.</br>
-2. Es wird überprüft ob die Daten alle korrekt eingegeben wurden.</br>
-3. Die eingegebenen Daten werden in der Datenbankgespeichert.</br>
-4. Der user become eine Bestätigung, dass das Produkt geändert wurde</br>
+1. Der User gibt Produktname,Hersteller und die Änderungen bei Herkunftsland, Einzelpreis und ob das Produkt auf Lager ist oder nicht an.
+2. Es wird überprüft ob die Daten alle korrekt eingegeben wurden.
+3. Die eingegebenen Daten werden in der Datenbankgespeichert.
+4. Der user become eine Bestätigung, dass das Produkt geändert wurde
 
 **exceptional flow** Falls der User die Daten nicht korrekt eingegeben hat wird eine Fehler-
                      Nachricht ausgegeben.
@@ -50,10 +50,10 @@
 **precondition**
 
 **main flow**
-1. Der User gibt den Produktnamen und den Hersteller an und drückt auf den Button löschen.</br>
-2. Es wird überprüft ob es das Produkt gibt.</br>
-3. Das Produkt wird aus der Datenbank gelöscht.</br>
-4. Der user become eine Bestätigung, dass das Produkt gelöscht wurde.</br>
+1. Der User gibt den Produktnamen und den Hersteller an und drückt auf den Button löschen.
+2. Es wird überprüft ob es das Produkt gibt.
+3. Das Produkt wird aus der Datenbank gelöscht.
+4. Der user become eine Bestätigung, dass das Produkt gelöscht wurde.
 
 **exceptional flow** Falls das Produkt nicht in der Datenbank existiert wird eine Fehlermeldung 
                      ausgegeben.
@@ -63,9 +63,9 @@
 **precondition**
 
 **main flow**
-1. Der User gibt den Produktnamen und den Hersteller an und drückt auf den Button suchen.</br>
-2. Es wird überprüft ob es das Produkt gibt.</br>
-3. Das Produkt wird geladen und im Browser gerendert.</br>
+1. Der User gibt den Produktnamen und den Hersteller an und drückt auf den Button suchen.
+2. Es wird überprüft ob es das Produkt gibt.
+3. Das Produkt wird geladen und im Browser gerendert.
 
 **exceptional flow** Falls das Produkt nicht in der Datenbank existiert wird eine Fehlermeldung 
                      ausgegeben.
@@ -75,9 +75,9 @@
 **precondition**
 
 **main flow**
-1. Der User gibt seinen Ufernamen und das Passwort ein und drückt auf den Button "login".</br>
-2. Es wird überprüft ob es den Ufernamen gibt und ob das Passwort korrekt ist.</br>
-3. Der User hat sich erfolgreich angemeldet und wird zur nächsten Seite weitergeleitet.</br>
+1. Der User gibt seinen Ufernamen und das Passwort ein und drückt auf den Button "login".
+2. Es wird überprüft ob es den Ufernamen gibt und ob das Passwort korrekt ist.
+3. Der User hat sich erfolgreich angemeldet und wird zur nächsten Seite weitergeleitet.
 
 **postcondition**
 
