@@ -23,8 +23,8 @@
 **main flow**
 1. Der User gibt Produktname,Hersteller,Herkunftsland, Einzelpreis und ob das Produkt auf Lager ist oder nicht an.<br>
 2. Es wird überprüft ob die Daten alle korrekt eingegeben wurden.<br>
-3. Die eingegebenen Daten werden in der Datenbankgespeichert.
-4. Der user become eine Bestätigung, dass das Produkt hinzugefügt wurde.
+3. Die eingegebenen Daten werden in der Datenbankgespeichert.<br>
+4. Der user become eine Bestätigung, dass das Produkt hinzugefügt wurde.<br>
 
 **postcondition**
 
@@ -87,4 +87,3 @@
                      Fehlermeldung ausgegeben. Der User kann sich über den Link "Registrieren"
                      zur Registrieren-Seite weiterleiten lassen falls er sich noch nicht registriert
                      hat.
-
