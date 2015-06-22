@@ -1,6 +1,6 @@
 <h1>Use Cases Online Shop</h1>
 
-<h3> 1. Registrieren</h3>
+<h3>1. Registrieren</h3>
 
 **precondtition** -
 
@@ -16,7 +16,7 @@
 **exceptional flow** Falls der user die Eingaben nicht korrekt ausgefüllt hat wird eine Fehlermeldung
                      aufgerufen.
 
-<h3>Produkt hinzufügen</h3>
+<h3>2.Produkt hinzufügen</h3>
 
 **precondition**
 
@@ -30,6 +30,33 @@
 
 **exceptional flow** Falls der User die Daten nicht korrekt eingegeben hat wird eine Fehler-
                      Nachricht ausgegeben.
+
+<h3>3.Produkt ändern</h3>
+
+**precondition**
+
+**main flow**
+1. Der User gibt Produktname,Hersteller und die Änderungen bei Herkunftsland, Einzelpreis und ob das Produkt auf Lager ist oder nicht an.
+2. Es wird überprüft ob die Daten alle korrekt eingegeben wurden.
+3. Die eingegebenen Daten werden in der Datenbankgespeichert.
+4. Der user become eine Bestätigung, dass das Produkt geändert wurde
+
+**exceptional flow** Falls der User die Daten nicht korrekt eingegeben hat wird eine Fehler-
+                     Nachricht ausgegeben.
+**exceptional flow** Falls es das Produkt nicht gibt wird eine Fehlermeldung ausgegeben.
+
+<h3>3.Produkt löschen</h3>
+
+**precondition**
+
+**main flow**
+1. Der User gibt den Produktnamen und den Hersteller an und drückt auf den Button löschen.
+2. Es wird überprüft ob es das Produkt gibt.
+3. Das Produkt wird aus der Datenbank gelöscht.
+4. Der user become eine Bestätigung, dass das Produkt gelöscht wurde.
+
+**exceptional flow** Falls das Produkt nicht in der Datenbank existiert wird eine Fehlermeldung 
+                     ausgegeben.
 
 
 
