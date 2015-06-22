@@ -11,14 +11,14 @@
 3. Die Daten werden in der Datenbank gespeichert
 4. Der User erhält eine Bestätigung für die Registrierung.
 
-**postcondition** -
+**postcondition** User wurde angelegt.
 
 **exceptional flow** Falls der user die Eingaben nicht korrekt ausgefüllt hat wird eine Fehlermeldung
                      aufgerufen.
 
 <h3>2. Produkt hinzufügen</h3>
 
-**precondition**
+**precondition** User ist als Admin angemeldet.
 
 **main flow**
 1. Der User gibt Produktname,Hersteller,Herkunftsland, Einzelpreis und ob das Produkt auf Lager ist oder nicht an.
@@ -33,7 +33,7 @@
 
 <h3>3. Produkt ändern</h3>
 
-**precondition**
+**precondition** User ist als Admin angemeldet.
 
 **main flow**
 1. Der User gibt Produktname,Hersteller und die Änderungen bei Herkunftsland, Einzelpreis und ob das Produkt auf Lager ist oder nicht an.
@@ -47,7 +47,7 @@
 
 <h3>4. Produkt löschen</h3>
 
-**precondition**
+**precondition** User ist als Admin angemeldet.
 
 **main flow**
 1. Der User gibt den Produktnamen und den Hersteller an und drückt auf den Button löschen.
@@ -64,15 +64,21 @@
 
 **main flow**
 1. Der User gibt den Produktnamen und den Hersteller an und drückt auf den Button suchen.
+***
+
 2. Es wird überprüft ob es das Produkt gibt.
+***
+
 3. Das Produkt wird geladen und im Browser gerendert.
+
+**postcondition
 
 **exceptional flow** Falls das Produkt nicht in der Datenbank existiert wird eine Fehlermeldung 
                      ausgegeben.
 
 <h3>6. Anmelden</h3>
 
-**precondition**
+**precondition** U
 
 **main flow**
 1. Der User gibt seinen Ufernamen und das Passwort ein und drückt auf den Button "login".
@@ -85,5 +91,4 @@
                      Fehlermeldung ausgegeben. Der User kann sich über den Link "Registrieren"
                      zur Registrieren-Seite weiterleiten lassen falls er sich noch nicht registriert
                      hat.
-
 
