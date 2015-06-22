@@ -82,7 +82,7 @@
 
 **main flow**
 
-1. Der User gibt seinen Ufernamen und das Passwort ein und drückt auf den Button "login".
+1. Der User gibt seinen Usernamen und das Passwort ein und drückt auf den Button "login".
 2. Es wird überprüft ob es den Ufernamen gibt und ob das Passwort korrekt ist.
 3. Der User hat sich erfolgreich angemeldet und wird zur nächsten Seite weitergeleitet.
 
