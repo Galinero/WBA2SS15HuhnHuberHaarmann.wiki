@@ -7,6 +7,8 @@ Ein weiteres Merkmal  der REST-Architektur ist das eindeutige Identifizieren von
 
 Auch die Anforderung der statuslosen Kommunikation war in der ursprünglichen Implementierung nicht komplett erfüllt. Ursprünglich existierte eine basketcollection, in der die gewünschten Produkte referenziert werden konnten. Da ein Einkaufswagen allerdings immer nur genau einem User zugeordnet werden soll, ist es sinnvoller dies bei der Implementierung zu berücksichtigen. Nun werden die gewünschten Produkte, statt in eine eigene collection ausgelagert, auch innerhalb der usercollection abgespeichert und klar dem entsprechenden User als Array zugeordnet.
 
+Anschließend werden Use-Cases erstellt, anhand derer die Anforderungen an die Implementierung des anstehenden Dienstnutzers, überprüft werden können.
+
 ##Bis 08.06.:
 Realisierung des Dienstgebers. Im Detail werden neben einem Anmeldungssystem und der Auslagerung der Userinformationen in eine usercollection innerhalb der mongodb-Datenbank, auch eine productscollection, sowie eine basketcollection erstellt. Innerhalb der productscollection, ist es nun möglich durch POST und GET Anfragen, Produkte hinzuzufügen, zu ändern, zu löschen, sowie allgemein nach Produktnamen zu suchen. Der Basket hingegen, zunächst nur rudimentär implementiert, ermöglicht es, einem festen User zugeordnet, einzelne Produkte zuzuordnen.
 
@@ -24,3 +26,4 @@ Anschließend informiert sich die Gruppe über in Frage kommende Datenbanksystem
 ##Bis 11.05. Erste Überlegungen, Exposé:
 Betrachten der Anforderungen und Erstellen erster Szenarien, um Anforderungen ermitteln und zukünftige Evaluierungen möglich zu machen.
 Entwickeln eines Konzepts für einen Supportchat einer Website, speziell angepasst auf die zuvor kreierten Szenarien.
+
