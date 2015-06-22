@@ -21,6 +21,7 @@
 **precondition** User ist als Admin angemeldet.
 
 **main flow**
+
 1. Der User gibt Produktname,Hersteller,Herkunftsland, Einzelpreis und ob das Produkt auf Lager ist oder nicht an.<br>
 2. Es wird überprüft ob die Daten alle korrekt eingegeben wurden.<br>
 3. Die eingegebenen Daten werden in der Datenbankgespeichert.<br>
@@ -36,6 +37,7 @@
 **precondition** User ist als Admin angemeldet.
 
 **main flow**
+
 1. Der User gibt Produktname,Hersteller und die Änderungen bei Herkunftsland, Einzelpreis und ob das Produkt auf Lager ist oder nicht an.
 2. Es wird überprüft ob die Daten alle korrekt eingegeben wurden.
 3. Die eingegebenen Daten werden in der Datenbankgespeichert.
@@ -50,6 +52,7 @@
 **precondition** User ist als Admin angemeldet.
 
 **main flow**
+
 1. Der User gibt den Produktnamen und den Hersteller an und drückt auf den Button löschen.
 2. Es wird überprüft ob es das Produkt gibt.
 3. Das Produkt wird aus der Datenbank gelöscht.
@@ -63,6 +66,7 @@
 **precondition**
 
 **main flow**
+
 1. Der User gibt den Produktnamen und den Hersteller an und drückt auf den Button suchen.
 2. Es wird überprüft ob es das Produkt gibt.
 3. Das Produkt wird geladen und im Browser gerendert.
@@ -77,6 +81,7 @@
 **precondition** U
 
 **main flow**
+
 1. Der User gibt seinen Ufernamen und das Passwort ein und drückt auf den Button "login".
 2. Es wird überprüft ob es den Ufernamen gibt und ob das Passwort korrekt ist.
 3. Der User hat sich erfolgreich angemeldet und wird zur nächsten Seite weitergeleitet.
