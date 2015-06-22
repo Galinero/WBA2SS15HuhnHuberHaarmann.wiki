@@ -79,6 +79,8 @@
 2. Es wird überprüft ob es den Ufernamen gibt und ob das Passwort korrekt ist.
 3. Der User hat sich erfolgreich angemeldet und wird zur nächsten Seite weitergeleitet.
 
+**postcondition**
+
 **exceptional flow** Wenn es den Ufernamen nicht gibt oder das Passwort falsch ist, wird eine         
                      Fehlermeldung ausgegeben. Der User kann sich über den Link "Registrieren"
                      zur Registrieren-Seite weiterleiten lassen falls er sich noch nicht registriert
