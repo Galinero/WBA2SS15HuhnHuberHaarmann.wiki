@@ -45,7 +45,7 @@
                      Nachricht ausgegeben.
 **exceptional flow** Falls es das Produkt nicht gibt wird eine Fehlermeldung ausgegeben.
 
-<h3>3.Produkt löschen</h3>
+<h3>4.Produkt löschen</h3>
 
 **precondition**
 
@@ -58,6 +58,17 @@
 **exceptional flow** Falls das Produkt nicht in der Datenbank existiert wird eine Fehlermeldung 
                      ausgegeben.
 
+<h3>5.Produkt suchen</h3>
+
+**precondition**
+
+**main flow**
+1. Der User gibt den Produktnamen und den Hersteller an und drückt auf den Button suchen.
+2. Es wird überprüft ob es das Produkt gibt.
+3. Das Produkt wird geladen und im Browser gerendert.
+
+**exceptional flow** Falls das Produkt nicht in der Datenbank existiert wird eine Fehlermeldung 
+                     ausgegeben.
 
 
 
