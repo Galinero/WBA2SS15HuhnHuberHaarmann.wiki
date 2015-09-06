@@ -35,23 +35,6 @@ Falls keine Produkte innerhalb der productsCollection vorhanden sind, wird ein F
 Der Dienstnutzer steht als eine Art Mittler zwischen dem Browser und dem Dienstgeber. Aus dem Browser (oder auch REST-Client) wird beispielsweise ein GET-Befehl auf eine Ressource gesendet, die dieser dann weiterleitet an den Dienstgeber. Je nachdem ob der entsprechende Request erfolgreich war oder nicht, erhält er Dienstnutzer nun einen Statuscode sowie in unserem Webservice in der Regel eine Meldung und kann nun die entsprechenden Inhalte an den Browser schicken, beispielsweise ein gesuchtes Produkt. Auch hier spielen Statuscodes sowie Meldungen wieder eine gewichtige Rolle, die z.B. bei einem Registrierungs-POST entsprechende Anweisungen nach sich ziehen (if-Abfrage im ejs-Dokument, bei positivem Statuscode erscheint beispielsweise ein Alert mit einer Erfolgsmeldung und zugehöriger Nutzer-ID, ansonsten eine Fehlermeldung)  
 Über das reine Request des Browsers entgegen nehmen und weiterleiten, sowie schließlich die Response des Servers entgegen nehmen und weiterleiten hinaus hat der Dienstnutzer noch eine weitere wesentliche Funktion. Der Webservice nutzt für das Erstellen der Seiten EJS-Templates. Diese ermöglichen es beispielsweise bei einem GET auf users, eine Schleife zu durchlaufen und alle User mit den eingestellten Informationen (z.B. nur Vor- und Nachname wichtig, Rest wie Strasse allerdings uninteressant) darzustellen. Im Dienstnutzer findet hierbei das Rendern der EJS-Datei in html statt. Je nachdem welche Informationen der Dienstnutzer also vom Dienstgeber und auf einer tieferen Ebene von der Datenbank erhält, werden aus einem EJS-Template unterschiedliche Inhalte gerendert.
 
-##Szenarien
-**Paul Wilhelmi**, 32, männlich, Inhaber eines Webshops für Gartenmöbel
-Paul hatte schon lange den Wunsch, seinen potentiellen Kundenkreis zu erweitern. Sein kleines Geschäft für Gartenmöbel ist seit Jahrzehnten im Familienbesitz, und liegt im etwas ländlicheren Herne bei Bochum. Gerade Kunden aus entfernteren Gegenden sind aktuell unerreichbar und anstatt mehr Kunden zu bekommen, ziehen immer mehr potentielle in die Großstädte. 
-
-**Gertrude Müller**, 77
-Gertrude kauft ihre Gartenmöbel schon seit langer Zeit bei Familie Wilhelmi, erinnert sich noch an die Zeiten zurück, in denen die nun rüstige Mutter Erna Wilhelmi, den Laden leitete. Auch wenn sie grundsätzlich lieber alle Fragen o.ä. persönlich klärt, macht ihr der Rücken schon länger einen Strich durch die Rechnung, wenn es um Unternehmungen außerhalb des Hauses geht. Das Telefonieren ist ihr eine Qual, seit ihre Schwerhörigkeit die letzten Jahre immer mehr zunahm.
-
-**Benny Knoche**, 23
-Benny ist einer dieser Menschen, die nicht oft das Haus verlassen. Er hält sich mit kleineren Gelegenheitsjobs über Wasser und verbringt seine restliche Zeit größtenteils vor dem Computer, um Online-Rollenspiele zu spielen. Die direkte Kommunikation mit Menschen war ihm schon immer ein Graus, was unter anderem in eine Schulzeit mündete, an die er sich nicht sehr gerne zurückerinnert. Nahezu alles was er kauft, bestellt er online, selbst seine Pizza.
-
-##Konzept Webshop
-###Funktion
-Webshop mit Login-System zur einfachen Verwaltung des Verkaufs bzw. der angebotenen Waren
-
-###Umsetzung:
-Realisierung des Webshops mithilfe von Nodejs, Expressjs und Mongodb. Möglichst einfaches Einfügen/Verändern von Waren hat Priorität bei dem Webshop, der die gespeicherten Daten mittels Mongodb verarbeiten und serverseitig über Nodejs/Expressjs laufen soll.
-
 ##Ressourcentabelle
 <table>
 <tr><th>Ressource</th><th>Methode</th><th>Semantik</th><th>Request-Type</th><th>Response-Type</th></tr>
@@ -80,6 +63,22 @@ Realisierung des Webshops mithilfe von Nodejs, Expressjs und Mongodb. Möglichst
  <tr><td>/admin/produktsuche/suche/:query</td><td>GET</td><td>Produkt suchen</td><td>text/plain</td><td>text/html</td></tr>
 </table>
 
+##Szenarien
+**Paul Wilhelmi**, 32, männlich, Inhaber eines Webshops für Gartenmöbel
+Paul hatte schon lange den Wunsch, seinen potentiellen Kundenkreis zu erweitern. Sein kleines Geschäft für Gartenmöbel ist seit Jahrzehnten im Familienbesitz, und liegt im etwas ländlicheren Herne bei Bochum. Gerade Kunden aus entfernteren Gegenden sind aktuell unerreichbar und anstatt mehr Kunden zu bekommen, ziehen immer mehr potentielle in die Großstädte. 
+
+**Gertrude Müller**, 77
+Gertrude kauft ihre Gartenmöbel schon seit langer Zeit bei Familie Wilhelmi, erinnert sich noch an die Zeiten zurück, in denen die nun rüstige Mutter Erna Wilhelmi, den Laden leitete. Auch wenn sie grundsätzlich lieber alle Fragen o.ä. persönlich klärt, macht ihr der Rücken schon länger einen Strich durch die Rechnung, wenn es um Unternehmungen außerhalb des Hauses geht. Das Telefonieren ist ihr eine Qual, seit ihre Schwerhörigkeit die letzten Jahre immer mehr zunahm.
+
+**Benny Knoche**, 23
+Benny ist einer dieser Menschen, die nicht oft das Haus verlassen. Er hält sich mit kleineren Gelegenheitsjobs über Wasser und verbringt seine restliche Zeit größtenteils vor dem Computer, um Online-Rollenspiele zu spielen. Die direkte Kommunikation mit Menschen war ihm schon immer ein Graus, was unter anderem in eine Schulzeit mündete, an die er sich nicht sehr gerne zurückerinnert. Nahezu alles was er kauft, bestellt er online, selbst seine Pizza.
+
+##Konzept Webshop
+###Funktion
+Webshop mit Login-System zur einfachen Verwaltung des Verkaufs bzw. der angebotenen Waren
+
+###Umsetzung:
+Realisierung des Webshops mithilfe von Nodejs, Expressjs und Mongodb. Möglichst einfaches Einfügen/Verändern von Waren hat Priorität bei dem Webshop, der die gespeicherten Daten mittels Mongodb verarbeiten und serverseitig über Nodejs/Expressjs laufen soll.
 
 ##Vorgehensweise
 Zu Beginn der Entwicklung stand die Erstellung mehrerer Szenarien, die eine Diskussionsgrundlage für mögliche Anforderungen bildete. Diese konnten im Laufe des Prozesses mehrfach zur Evaluierung herangezogen werden.
