@@ -37,13 +37,11 @@ Der Dienstnutzer steht als eine Art Mittler zwischen dem Browser und dem Dienstg
 
 ##Umsetzung der Präsentationslogik
 
-Die Präsentation der Seite wird mit Hilfe von Bootstrap realisiert. Sie ist absichtlich sehr einfach  
-gehalten, da sich der User auf die Produkte konzentrieren soll. Diese Design-Entscheidung, sieht man  
-auch häufig bei bekannten Verkaufsseiten wie Ebay oder Amazon. Die Navigationsleiste beinhaltet den Warenkorb, die meist gekauften Produkte, das Profil des Nutzers und eine Suche für Produkte.
-Unter der Navigationsleiste ist der Inhalt in einem zentralen div angelegt. Hier werden auf jeder  
-einzelnen Seite die verschiedenen Inhalte angezeigt. Wenn man das Fenster verkleinert, oder die Seite auf einem kleineren Display angezeigt wird, ändert sich die Anordnung der Seite. So können alle Inhalte  
-trotz der geringeren Auflösung ohne Fehler angezeigt werden und die Seite ist auch für Smartphone
-User sinnvoll aufgebaut. 
+Die Präsentation der Seite wird mit Hilfe von Bootstrap realisiert. Das bewusst einfach gehaltene Design lenkt nicht von den eigentlichen Produkten ab, die im Rahmen eines Webshops natürlich im Fokus stehen sollten. Ein Prinzip das sich in der Vergangenheit auch die Größen des Online-Handels wie etwa amazon oder ebay zunutze machten.  
+
+Die Navigationsleiste beinhaltet den Warenkorb, die meist gekauften Produkte, das Profil des Nutzers und eine Suche für Produkte und bietet damit eine gute Zugänglichkeit zu den Kernelementen dieses Webservices.   
+Unter der Navigationsleiste ist der Inhalt in einem zentralen div angelegt, in dem auf jeder einzelnen Seite die verschiedenen aus ejs gerenderten Inhalte angezeigt werden.  
+Wird das Fenster verkleinert, oder die Seite auf einem kleineren Display angezeigt, so ändert sich die Anordnung der Seite. Alle Inhalte können so, selbst bei einer bedeutend geringeren Auflösung, ohne Fehler angezeigt werden und die Seite ist auch für Smartphone oder Tablet Nutzer geeignet. 
 
 ##Ressourcentabelle
 <table>
