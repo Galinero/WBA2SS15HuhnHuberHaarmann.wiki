@@ -8,8 +8,11 @@ Der Dienstgeber ist in seiner wesentlichen Funktion das Bindeglied zwischen Dien
 Die Wahl einer Datenbank fiel in unserem Fall auf mongodb aufgrund der größeren Verbreitung und reichhaltigerer Möglichkeiten als über das vorgeschlagene Redis.
 
 **Aufbau**:
+
 -Shop  
+##
         -usercollection  
+##
         -productcollection  
 
 Erhält der Service nun eine Anfrage vom Dienstnutzer, so ruft er anschließend die entsprechenden mongodb eigenen Befehle auf.  
