@@ -116,7 +116,10 @@ Auch hinsichtlich der eigentlich angestrebten Funktionalität konnte nicht jeder
 Gerade das Zusammenspiel der zwei Server untereinander sorgte für einige Probleme, so dass viel Zeit eher der Fehlerbehebung bzw. der Übertragung einer zu Beginn nur mit einem Server getesteten Funktionalität auf zwei klar in Dienstgeber und –nutzer unterteilten Server gewidmet werden musste, als der Implementierung weiterer Logik und Funktionen.
 
 ##Arbeitsmatrix
-a	b	Frontend	Dokumentation
-Maximlian	70	50	0
-Oliver	30	40	95
-Yannik	0	10	5
+<table>
+<tr><th></th><th>Backend</th><th>Frontend</th><th>Dokumentation</th></tr>
+ <tr><td>Maximlian</td><td>70</td><td>50</td><td>0</td></tr>
+ <tr><td>Oliver</td><td>30</td><td>40</td><td>95</td></tr>
+ <tr><td>Yannik</td><td>0</td><td>10</td><td>5</td></tr>
+</table>
+
