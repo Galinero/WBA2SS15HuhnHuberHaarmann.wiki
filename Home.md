@@ -33,7 +33,7 @@ Falls keine Produkte innerhalb der productsCollection vorhanden sind, wird ein F
 Der Dienstnutzer steht als eine Art Mittler zwischen dem Browser und dem Dienstgeber. Aus dem Browser (oder auch REST-Client) wird beispielsweise ein GET-Befehl auf eine Ressource gesendet, die dieser dann weiterleitet an den Dienstgeber. Je nachdem ob der entsprechende Request erfolgreich war oder nicht, erhält er Dienstnutzer nun einen Statuscode sowie in unserem Webservice in der Regel eine Meldung und kann nun die entsprechenden Inhalte an den Browser schicken, beispielsweise ein gesuchtes Produkt. Auch hier spielen Statuscodes sowie Meldungen wieder eine gewichtige Rolle, die z.B. bei einem Registrierungs-POST entsprechende Anweisungen nach sich ziehen (if-Abfrage im Browser, bei positivem Statuscode erscheint beispielsweise ein Alert mit einer Erfolgsmeldung und zugehöriger Nutzer-ID, ansonsten eine Fehlermeldung)  
 Über das reine Request des Browsers entgegen nehmen und weiterleiten, sowie schließlich die Response des Servers entgegen nehmen und weiterleiten hinaus hat der Dienstnutzer noch eine weitere wesentliche Funktion. Der Webservice nutzt für das Erstellen der Seiten EJS-Templates. Diese ermöglichen es beispielsweise bei einem GET auf users, eine Schleife zu durchlaufen und alle User mit den eingestellten Informationen (z.B. nur Vor- und Nachname wichtig, Rest wie Strasse allerdings uninteressant) darzustellen. Im Dienstnutzer findet hierbei das Rendern der EJS-Datei in html statt. Je nachdem welche Informationen der Dienstnutzer also vom Dienstgeber und auf einer tieferen Ebene von der Datenbank erhält, werden aus einem EJS-Template unterschiedliche Inhalte gerendert.
 
-##Szenarien:
+##Szenarien
 Paul Wilhelmi, 32, männlich, Inhaber eines Webshops für Gartenmöbel
 Paul hatte schon lange den Wunsch, seinen potentiellen Kundenkreis zu erweitern. Sein kleines Geschäft für Gartenmöbel ist seit Jahrzehnten im Familienbesitz, und liegt im etwas ländlicheren Herne bei Bochum. Gerade Kunden aus entfernteren Gegenden sind aktuell unerreichbar und anstatt mehr Kunden zu bekommen, ziehen immer mehr potentielle in die Großstädte. 
 
@@ -52,7 +52,7 @@ Realisierung des Webshops mithilfe von Nodejs, Expressjs und Mongodb. Möglichst
 
 ##Ressourcentabelle
 
-##Vorgehensweise:
+##Vorgehensweise
 Zu Beginn der Entwicklung stand die Erstellung mehrerer Szenarien, die eine Diskussionsgrundlage für mögliche Anforderungen bildete. Diese konnten im Laufe des Prozesses mehrfach zur Evaluierung herangezogen werden.
 Ein darauf basierendes Exposé behandelte das Konzept eines Supportchats einer Website, das gerade in kommerziellen Umgebungen hätte zum Tragen kommen können (z.B. auf Webshops, aber auch für normale Läden, die so auf andere Art und Weise als vor Ort oder per Telefon mit Kunden in Kontakt treten konnten).  
 Diese Idee wurde nach einer ausgiebigen Evaluation allerdings schnell wieder fallen gelassen. Insbesondere die Kriterien des Dienstgeber/Dienstnutzer–Modells sind durch einen Support-Chat nicht erfüllt. Auch wenn eine Aufteilung einzelner Support-Anfragen z.B. in Problemkategorien oder klar einzelnen Usern zugeordnete Problem-ID’s angedacht waren, hätte eine Umsetzung trotzdem nicht die simple Input-Output-Ebene verlassen.
@@ -68,7 +68,7 @@ Inzwischen herrscht zudem eine noch striktere Trennung zwischen Dienstnutzer und
 Der Web-Service beschäftigte sich bislang vorrangig mit den CRUD-Mechaniken, um Produkte abzufragen, zu ändern, oder ähnliches. Eine wirkliche Programmierlogik blieb dabei allerdings außen vor. Nun ist es allerdings möglich, die Produkte nach ihrer Beliebtheit zu sortieren. Indikator bzw. maßgeblicher Zähler ist hierbei das „gekauft“-Attribut eines Produktes.  
 Tests und das Beheben etwaiger gefundener Fehler bildeten den Abschluss dieser Entwicklungsphase.
 
-##Fazit :
+##Fazit 
 Die angedachten Kernelemente sind implementiert und lauffähig. Betrachtet man die Produkt- und die Nutzerverwaltung als primäre Ziele, so sind diese durch die unterschiedlichen im Web-Service verankerten CRUD-Operationen erfüllt. Auch eine Unterteilung der Rechte existiert, so dass man nur als eingeloggter Administrator Änderungen vollziehen können soll.  
 Wesentliche Vorgabe war es einen Service zu entwerfen, der den Ansprüchen einer REST-Architektur genügt. So sind die Ressourcen klar identifiziert über einzelne URLs, die hierarchisch aufgebaut sind. Insbesondere das Befolgen des Prinzips der Zustandslosigkeit zog im Laufe der Entwicklung einige Änderungen nach sich, da keine Zustände z.B. über Cookies gespeichert werden sollten. Als Resultat steht am Ende ein den Usern zugeordneter Basket, der als Ressource klar über eine URL ansprechbar ist.  
 
@@ -79,4 +79,4 @@ Auch hinsichtlich der eigentlich angestrebten Funktionalität konnte nicht jeder
 
 Gerade das Zusammenspiel der zwei Server untereinander sorgte für einige Probleme, so dass viel Zeit eher der Fehlerbehebung bzw. der Übertragung einer zu Beginn nur mit einem Server getesteten Funktionalität auf zwei klar in Dienstgeber und –nutzer unterteilten Server gewidmet werden musste, als der Implementierung weiterer Logik und Funktionen.
 
-##Arbeitsmatrix:
+##Arbeitsmatrix
