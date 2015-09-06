@@ -51,6 +51,32 @@ Webshop mit Login-System zur einfachen Verwaltung des Verkaufs bzw. der angebote
 Realisierung des Webshops mithilfe von Nodejs, Expressjs und Mongodb. Möglichst einfaches Einfügen/Verändern von Waren hat Priorität bei dem Webshop, der die gespeicherten Daten mittels Mongodb verarbeiten und serverseitig über Nodejs/Expressjs laufen soll.
 
 ##Ressourcentabelle
+<table>
+<tr><th>Ressource</th><th>Methode</th><th>Semantik</th><th>Request-Type</th><th>Response-Type</th></tr>
+ <tr><td>/login</td><td>POST</td><td>Übertragen von Anmeldeinformationen</td><td>application/json</td><td>application/json</td></tr>
+ <tr><td>/users</td><td>POST</td><td>Neuen User hinzufügen</td><td>application/json</td><td>application/json</td></tr>
+ <tr><td>/users</td><td>GET</td><td>Alle registrierten Nutzer auslesen</td><td>text/plain</td><td>application/json</td></tr>
+ <tr><td>/users/:id</td><td>GET</td><td>Liest Nutzerinformationen aus</td><td>text/plain</td><td>application/json</td></tr>
+ <tr><td>/users/:id</td><td>PUT</td><td>Verändert Nutzerinformationen</td><td>application/json</td><td>application/json</td></tr>
+ <tr><td>/users/:id</td><td>DELETE</td><td>Nutzer löschen</td><td>application/json</td><td>application/json</td></tr>
+ <tr><td>/products</td><td>POST</td><td>Neues Produkt hinzufügen</td><td>application/json</td><td>application/json</td></tr>
+ <tr><td>/products</td><td>PUT</td><td>Verändert Produktinformationen</td><td>application/json</td><td>application/json</td></tr>
+ <tr><td>/products</td><td>GET</td><td>Alle registrierten Produkte auslesen</td><td>text/plain</td><td>application/json</td></tr>
+ <tr><td>/products/:id</td><td>GET</td><td>Produkt auslesen</td><td>text/plain</td><td>application/json</td></tr>
+ <tr><td>/products/:id</td><td>DELETE</td><td>Produkt löschen</td><td>application/json</td><td>application/json</td></tr>
+ <tr><td>/products/:id/basket/:id</td><td>GET</td><td>Produkt in Warenkorb von Nutzer hinzufügen</td><td>text/plain</td><td>application/json</td></tr>
+ <tr><td>/products/:id/basket/:id</td><td>DELETE</td><td>Produkt aus Warenkorb von Nutzer entfernen</td><td>application/json</td><td>application/json</td></tr>
+ <tr><td>/products/:id/basket</td><td>GET</td><td>Warenkorb von Nutzer auslesen</td><td>text/plain</td><td>application/json</td></tr>
+ <tr><td>/products/:id/basket/</td><td>DELETE</td><td>Warenkorb von Nutzer löschen</td><td>application/json</td><td>application/json</td></tr>
+ <tr><td>/products/:id/basket/:id</td><td>PUT</td><td>Anzahl eines Produktes in Warenkorb verändern</td><td>application/json</td><td>application/json</td></tr>
+ <tr><td>/logic/:id</td><td>GET</td><td>Alle registrierten Produkte nach Beliebtheit sortiert auslesen</td><td>text/plain</td><td>application/json</td></tr>
+ <tr><td>/start</td><td>GET</td><td>Loginseite aufrufen</td><td>text/plain</td><td>text/html</td></tr>
+ <tr><td>/registrierung</td><td>GET</td><td>Ressource (Nutzer-)Registrierung aufrufen</td><td>text/plain</td><td>text/html</td></tr>
+ <tr><td>/admin/produktregistrierung</td><td>GET</td><td>Ressource Produktregistrierung aufrufen</td><td>text/plain</td><td>text/html</td></tr>
+ <tr><td>/admin/products</td><td>GET</td><td>Produktübersicht für Admin (mit entsprechenden CRUD-Optionen)</td><td>text/plain</td><td>text/html</td></tr>
+ <tr><td>/admin/produktsuche</td><td>GET</td><td>Ressource Produktsuche aufrufen</td><td>text/plain</td><td>text/html</td></tr>
+ <tr><td>/admin/produktsuche/suche/:query</td><td>GET</td><td>Produkt suchen</td><td>text/plain</td><td>text/html</td></tr>
+</table>
 
 ##Vorgehensweise
 Zu Beginn der Entwicklung stand die Erstellung mehrerer Szenarien, die eine Diskussionsgrundlage für mögliche Anforderungen bildete. Diese konnten im Laufe des Prozesses mehrfach zur Evaluierung herangezogen werden.
@@ -59,7 +85,7 @@ Diese Idee wurde nach einer ausgiebigen Evaluation allerdings schnell wieder fal
 Mit Blick auf die bereits kreierten Szenarien wurden anschließend neue Überlegungen angestellt. Ein Webshop mit dem Fokus der Überlegungen darauf, insbesondere Anwendungslogik wie Favoriten oder individualisierte Vorschläge zu implementieren, war das vorläufige Ergebnis. Anschließend wurden Informationen über in Frage kommende Datenbanksysteme für das Erfassen der Produkte herangezogen und im Hinblick auf die enorme Verbreitung und zahlreichen Möglichkeiten schließlich in Absprache mit den Gruppen-Betreuern MongoDb anstatt des vorgeschlagenen Redis ausgewählt. Simultan zu den geforderten Programmieraufgaben, die einen guten Einblick in erste Mechanismen boten, wurde nun eine Anmeldeseite basierend auf nodejs und expressjs entwickelt, die die Benutzerinformationen zunächst als json-Dateien speichert, ehe eine weitere Überarbeitung diese Informationen schließlich schon in eigene mongodb-Datenbank auslagerte.  
 Anschließend stand die Realisierung des Dienstgebers im Vordergrund. Im Detail wurden neben einem Anmeldungssystem und der Auslagerung der Userinformationen in eine usercollection innerhalb der mongodb-Datenbank, auch eine productscollection, sowie eine basketcollection erstellt. Innerhalb der productscollection war es nun möglich durch POST und GET Anfragen, Produkte hinzuzufügen, zu ändern, zu löschen, sowie allgemein nach Produktnamen zu suchen. Der Basket hingegen, zunächst nur rudimentär implementiert, ermöglichte es, einem festen User zugeordnet, einzelne Produkte zuzuordnen.  
 Basierend auf der Evaluation der Besprechung mit den Gruppenleitern, wurde die bisherige Implementation schließlich noch einmal genauer auf die REST-Tauglichkeit hin überprüft. Einer der Grundpfeiler der REST-Spezifikation ist CRUD, was sich dadurch äußert, dass das Beschaffen/Ändern etc. von Informationen, über die standardisierten HTTP-Befehle GET, PUT, POST und DELETE erfolgt. Die bisherige Implementierung allerdings verwendete zum Ändern eines Produkts innerhalb der productscollection bislang auch POST-Befehle, die durch mongodb bereitgestellte Änderungsmethoden aufriefen. Um REST-Konformität zu erreichen, wurde der Änderungsmechanismus auf PUT-Befehle umgestellt.  
-Ein weiteres Merkmal der REST-Architektur ist das eindeutige Identifizieren von Ressourcen durch URIs. Insbesondere die Abstraktionsebenen von Ressourcen sind hieraus ersichtlich. Um dieser Anforderung in Gänze gerecht zu werden, wurden die Ressourcen noch klarer schon innerhalb der URI voneinander differenziert und insbesondere die Verschachtelungstiefe (z.B. /products/elektronik/123) wurd einem Update unterzogen.
+Ein weiteres Merkmal der REST-Architektur ist das eindeutige Identifizieren von Ressourcen durch URIs. Insbesondere die Abstraktionsebenen von Ressourcen sind hieraus ersichtlich. Um dieser Anforderung in Gänze gerecht zu werden, wurden die Ressourcen noch klarer schon innerhalb der URI voneinander differenziert und insbesondere die Verschachtelungstiefe (z.B. /products/elektronik/123) wurde einem Update unterzogen.
 Auch die Anforderung der statuslosen Kommunikation war in der ursprünglichen Implementierung nicht komplett erfüllt. Ursprünglich existierte eine basketcollection, in der die gewünschten Produkte referenziert werden konnten. Da ein Einkaufswagen allerdings immer nur genau einem User zugeordnet werden soll, ist es sinnvoller dies bei der Implementierung zu berücksichtigen. Nun werden die gewünschten Produkte, statt in eine eigene collection ausgelagert, auch innerhalb der usercollection abgespeichert und klar dem entsprechenden User als Array zugeordnet.  
 Anschließend wurden Use-Cases erstellt, anhand derer die Anforderungen an die Implementierung des anstehenden Dienstnutzers, überprüft werden können.  
 In der finalen Entwicklungsphase erhielt nun insbesondere die Basket-Verwaltung größere Beachtung. Produkte können nun einem für jeden Benutzer individuell zugewiesenen Basket auf der Produktübersichtsseite hinzugefügt werden.  
