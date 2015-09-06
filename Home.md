@@ -1,4 +1,4 @@
-
+#
 ## Dokumentation des Service
 ### Definition der Ressourcen und betrachtete Alternativen
 Eine eindeutige Identifzierung einzelner Ressourcen stellt eines der wesentlichen Prinzipen eine REST-Architektur dar. Basierend darauf sind die Nutzer sowie Produkte individuell über URLs ansprechbar und der Nutzer erhält bei einem GET auf /users/ beispielsweise auch eine Liste aller Nutzer, da auch dies eine eigene (Listen-)ressource darstellt. Im Laufe der Entwicklung sorgte gerade das Ziel einer hierarchischen URL-Struktur mehrfach für Veränderungen.  
@@ -8,9 +8,9 @@ Der Dienstgeber ist in seiner wesentlichen Funktion das Bindeglied zwischen Dien
 Die Wahl einer Datenbank fiel in unserem Fall auf mongodb aufgrund der größeren Verbreitung und reichhaltigerer Möglichkeiten als über das vorgeschlagene Redis.
 
 **Aufbau**:
-   -Shop
-        -usercollection
-         -productcollection
+-Shop  
+        -usercollection  
+        -productcollection  
 
 Erhält der Service nun eine Anfrage vom Dienstnutzer, so ruft er anschließend die entsprechenden mongodb eigenen Befehle auf.  
 Als Beispiel der Ablauf bei der Registrierung eines Users:
