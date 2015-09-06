@@ -51,7 +51,7 @@ Webshop mit Login-System zur einfachen Verwaltung des Verkaufs bzw. der angebote
 Realisierung des Webshops mithilfe von Nodejs, Expressjs und Mongodb. Möglichst einfaches Einfügen/Verändern von Waren hat Priorität bei dem Webshop, der die gespeicherten Daten mittels Mongodb verarbeiten und serverseitig über Nodejs/Expressjs laufen soll.
 
 ##Ressourcentabelle
-<table>
+<table width="100%">
 <tr><th>Ressource</th><th>Methode</th><th>Semantik</th><th>Request-Type</th><th>Response-Type</th></tr>
  <tr><td>/login</td><td>POST</td><td>Übertragen von Anmeldeinformationen</td><td>application/json</td><td>application/json</td></tr>
  <tr><td>/users</td><td>POST</td><td>Neuen User hinzufügen</td><td>application/json</td><td>application/json</td></tr>
