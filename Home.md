@@ -26,7 +26,7 @@ Als Beispiel der Ablauf bei der Registrierung eines Users:
 
 ### Anwendungslogik
 Der Dienstgeber ist in der Lage, die Produkte nach Beliebtheit sortiert anzuordnen. Der Abruf dieser Funktionalität erfolgt über eine seperate URL.  
-Um dies zu ermöglichen, durchsucht der die komplette productCollection und fügt sie mit einer mongodb eigenen Funktion (find().toArray()) in ein zuvor angelegtes, leeres Array ein. Anschließend werden die gekauft-Attribute der Produkte miteinander verglichen und als Ergebnis der Höhe nach sortiert in JSON-Form wieder an den Dienstnutzer ausgegeben zusammen mit einem entsprechenden Statuscode.  
+Um dies zu ermöglichen, durchsucht er die komplette productCollection und fügt sie mit einer mongodb eigenen Funktion (find().toArray()) in ein zuvor angelegtes, leeres Array ein. Anschließend werden die gekauft-Attribute der Produkte miteinander verglichen und als Ergebnis der Höhe nach sortiert in JSON-Form wieder an den Dienstnutzer ausgegeben zusammen mit einem entsprechenden Statuscode.  
 Falls keine Produkte innerhalb der productsCollection vorhanden sind, wird ein Fehlercode und eine entsprechende Fehlermeldung an den Dienstnutzer weitergegeben.
 
 
