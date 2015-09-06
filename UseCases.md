@@ -67,7 +67,7 @@
 
 **main flow**
 
-1. Der User gibt den Produktnamen und den Hersteller an und drückt auf den Button suchen.
+1. Der User gibt den Produktnamen und an und drückt auf den Button suchen.
 2. Es wird überprüft ob es das Produkt gibt.
 3. Das Produkt wird geladen und im Browser gerendert.
 
@@ -83,25 +83,13 @@
 **main flow**
 
 1. Der User gibt seinen Usernamen und das Passwort ein und drückt auf den Button "login".
-2. Es wird überprüft ob es den Ufernamen gibt und ob das Passwort korrekt ist.
+2. Es wird überprüft ob es den Usernamen gibt und ob das Passwort korrekt ist.
 3. Der User hat sich erfolgreich angemeldet und wird zur nächsten Seite weitergeleitet.
 
 **postcondition**
 
-**exceptional flow** Wenn es den Ufernamen nicht gibt oder das Passwort falsch ist, wird eine     Fehlermeldung ausgegeben. Der User kann sich über den Link "Registrieren"
+**exceptional flow** Wenn es den Usernamen nicht gibt oder das Passwort falsch ist, wird eine Fehlermeldung ausgegeben. Der User kann sich über den Link "Registrieren"
                      zur Registrieren-Seite weiterleiten lassen falls er sich noch nicht registriert
                      hat.
 
-<h3>7. Produkt bestellen</h3>
 
-**precondition** Produkt ist ausgewaehlt, Produkt ist auf Lager
-
-**main flow**
-
-1. 
-2. 
-3. 
-
-**postcondition**
-
-**exceptional flow** 
